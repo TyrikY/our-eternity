@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Our Eternity</title>
+  <meta name="description" content="A little corner of the internet for the two of us: our photos, movies, places, and plans.">
+  <meta name="theme-color" content="#0f1226">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1226'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23e6c48b' font-family='Georgia,serif'%3E%E2%88%9E%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Icon sprite -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute">
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h8M16 7h4M4 17h4M12 17h8"/><circle cx="14" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor" stroke="none"/><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V5M7 9l5-5 5 5M5 20h14"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#moments" aria-label="Our Eternity, home">
+        <span class="brand-mark" aria-hidden="true">&infin;</span>
+        <span class="brand-text">Our Eternity</span>
+      </a>
+
+      <nav class="tabs" role="tablist" aria-label="Sections" id="tabs">
+        <button class="tab" role="tab" type="button" id="tab-moments" data-tab="moments" aria-controls="panel-moments" aria-selected="true">
+          <svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg><span>Moments</span>
+        </button>
+        <button class="tab" role="tab" type="button" id="tab-movies" data-tab="movies" aria-controls="panel-movies" aria-selected="false" tabindex="-1">
+          <svg class="ico" aria-hidden="true"><use href="#i-film"/></svg><span>Movies</span>
+        </button>
+        <button class="tab" role="tab" type="button" id="tab-places" data-tab="places" aria-controls="panel-places" aria-selected="false" tabindex="-1">
+          <svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>Places</span>
+        </button>
+        <button class="tab" role="tab" type="button" id="tab-next" data-tab="next" aria-controls="panel-next" aria-selected="false" tabindex="-1">
+          <svg class="ico" aria-hidden="true"><use href="#i-sparkle"/></svg><span>Next up</span>
+        </button>
+      </nav>
+
+      <button class="icon-btn" type="button" id="settingsBtn" aria-label="Settings and backup" title="Settings and backup">
+        <svg class="ico" aria-hidden="true"><use href="#i-sliders"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+
+    <!-- ============ MOMENTS ============ -->
+    <section class="panel" id="panel-moments" role="tabpanel" aria-labelledby="tab-moments">
+      <div class="hero">
+        <p class="eyebrow">Where we'd spend forever</p>
+        <h1 id="heroTitle">Your Name &amp; Her Name</h1>
+        <p class="tagline" id="heroTagline"></p>
+        <div class="counter" id="counter" aria-live="polite"></div>
+        <p class="counter-note" id="counterNote"></p>
+      </div>
+
+      <div class="booth" id="ss">
+        <div class="arch-wrap">
+          <div class="arch" id="ssStage" aria-roledescription="carousel" aria-label="Photo slideshow of our life together">
+            <div class="ss-layer is-active" id="ssLayerA">
+              <img class="ss-bg" alt="" aria-hidden="true" decoding="async">
+              <img class="ss-fg" alt="" decoding="async">
+            </div>
+            <div class="ss-layer" id="ssLayerB">
+              <img class="ss-bg" alt="" aria-hidden="true" decoding="async">
+              <img class="ss-fg" alt="" decoding="async">
+            </div>
+            <div class="ss-empty" id="ssEmpty">
+              <span class="ss-empty-mark" aria-hidden="true">&infin;</span>
+              <p>Our story is waiting for its first photo.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ss-info">
+          <p class="ss-count" id="ssCount" aria-live="polite"></p>
+          <h2 class="ss-caption" id="ssCaption">Our story starts here</h2>
+          <p class="ss-date" id="ssDate"></p>
+
+          <div class="ss-progress" id="ssProgress" aria-hidden="true"><span></span></div>
+
+          <div class="ss-controls">
+            <div class="ss-nav" id="ssNav">
+              <button class="icon-btn" type="button" id="ssPrev" aria-label="Previous photo"><svg class="ico" aria-hidden="true"><use href="#i-prev"/></svg></button>
+              <button class="icon-btn" type="button" id="ssPlay" aria-label="Pause slideshow"><svg class="ico" aria-hidden="true"><use id="ssPlayIcon" href="#i-pause"/></svg></button>
+              <button class="icon-btn" type="button" id="ssNext" aria-label="Next photo"><svg class="ico" aria-hidden="true"><use href="#i-next"/></svg></button>
+            </div>
+            <button class="btn btn-primary" type="button" id="ssAdd"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>Add photos</button>
+            <button class="icon-btn" type="button" id="ssEdit" aria-label="Edit caption and date" title="Edit caption and date" hidden><svg class="ico" aria-hidden="true"><use href="#i-pencil"/></svg></button>
+            <button class="icon-btn danger" type="button" id="ssDelete" aria-label="Remove this photo" title="Remove this photo" hidden><svg class="ico" aria-hidden="true"><use href="#i-trash"/></svg></button>
+          </div>
+
+          <div class="thumbs" id="ssThumbs" aria-label="All photos"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MOVIES ============ -->
+    <section class="panel" id="panel-movies" role="tabpanel" aria-labelledby="tab-movies" hidden>
+      <header class="section-head">
+        <p class="eyebrow">Nights at the cinema</p>
+        <h2>Movies we've watched</h2>
+        <p class="lede">Every film we've shared, with the stars we gave it and the little things we want to remember.</p>
+      </header>
+
+      <form class="card form" id="movieForm" autocomplete="off">
+        <div class="field grow">
+          <label for="movieTitle">Movie</label>
+          <input id="movieTitle" type="text" required maxlength="120" placeholder="What did we watch?">
+        </div>
+        <div class="field">
+          <label for="movieDate">Date watched</label>
+          <input id="movieDate" type="date">
+        </div>
+        <div class="field">
+          <span class="label" id="movieRatingLabel">Our rating</span>
+          <div class="stars-input" id="movieStars" role="radiogroup" aria-labelledby="movieRatingLabel"></div>
+          <input id="movieRating" type="hidden" value="0">
+        </div>
+        <div class="field full">
+          <label for="movieNote">A memory from it (optional)</label>
+          <input id="movieNote" type="text" maxlength="240" placeholder="Who stole the popcorn?">
+        </div>
+        <button class="btn btn-primary" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>Add movie</button>
+      </form>
+
+      <div class="toolbar">
+        <input id="movieSearch" type="search" placeholder="Search our movies" aria-label="Search our movies">
+        <span class="count" id="movieCount"></span>
+      </div>
+      <div class="grid" id="movieList"></div>
+      <p class="empty" id="movieEmpty" hidden></p>
+    </section>
+
+    <!-- ============ PLACES ============ -->
+    <section class="panel" id="panel-places" role="tabpanel" aria-labelledby="tab-places" hidden>
+      <header class="section-head">
+        <p class="eyebrow">Worlds we've wandered</p>
+        <h2>Places we've been</h2>
+        <p class="lede">The restaurants, trails, towns, and hidden corners that became ours.</p>
+      </header>
+
+      <form class="card form" id="placeForm" autocomplete="off">
+        <div class="field grow">
+          <label for="placeName">Place</label>
+          <input id="placeName" type="text" required maxlength="120" placeholder="Where did we go?">
+        </div>
+        <div class="field">
+          <label for="placeDate">Date visited</label>
+          <input id="placeDate" type="date">
+        </div>
+        <div class="field full">
+          <label for="placeNote">What made it special (optional)</label>
+          <input id="placeNote" type="text" maxlength="240" placeholder="The view, the food, the wrong turn...">
+        </div>
+        <button class="btn btn-primary" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>Add place</button>
+      </form>
+
+      <div class="toolbar">
+        <input id="placeSearch" type="search" placeholder="Search our places" aria-label="Search our places">
+        <span class="count" id="placeCount"></span>
+      </div>
+      <div class="grid" id="placeList"></div>
+      <p class="empty" id="placeEmpty" hidden></p>
+    </section>
+
+    <!-- ============ NEXT UP ============ -->
+    <section class="panel" id="panel-next" role="tabpanel" aria-labelledby="tab-next" hidden>
+      <header class="section-head">
+        <p class="eyebrow">Our next forever</p>
+        <h2>Ideas for what's next</h2>
+        <p class="lede">Date ideas and movies we're saving for later. Tick them off as we go.</p>
+      </header>
+
+      <form class="card form" id="ideaForm" autocomplete="off">
+        <div class="field">
+          <label for="ideaKind">Type</label>
+          <select id="ideaKind">
+            <option value="date">Date idea</option>
+            <option value="movie">Movie to watch</option>
+          </select>
+        </div>
+        <div class="field grow">
+          <label for="ideaText">The idea</label>
+          <input id="ideaText" type="text" required maxlength="140" placeholder="Sunset picnic, a new restaurant, a movie we keep hearing about...">
+        </div>
+        <button class="btn btn-primary" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>Add idea</button>
+      </form>
+
+      <div class="card surprise">
+        <button class="btn btn-ghost" type="button" id="ideaSurprise"><svg class="ico" aria-hidden="true"><use href="#i-sparkle"/></svg>Surprise us</button>
+        <p id="surpriseResult" aria-live="polite">Can't decide? Let fate pick something from our list.</p>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h3 class="col-title">Date ideas <span class="count" id="dateCount"></span></h3>
+          <ul class="idea-list" id="ideaDates"></ul>
+          <p class="empty" id="dateEmpty" hidden>No date ideas yet. Add one above.</p>
+        </div>
+        <div>
+          <h3 class="col-title">Movies to watch <span class="count" id="movieIdeaCount"></span></h3>
+          <ul class="idea-list" id="ideaMovies"></ul>
+          <p class="empty" id="movieIdeaEmpty" hidden>No movies saved yet. Add one above.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <p><span aria-hidden="true">&infin;</span> Made with love, for as long as we have.</p>
+  </footer>
+
+  <!-- ============ MUSIC ============ -->
+  <div class="music" id="music">
+    <section class="music-panel is-collapsed" id="musicPanel" aria-label="Music player" inert>
+      <div class="music-head">
+        <h2>Our soundtrack</h2>
+        <button class="icon-btn sm" type="button" id="musicClose" aria-label="Close music player"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="music-frame" id="musicFrameWrap">
+        <p class="music-empty" id="musicEmpty">Paste a link to a song, album, or playlist and it will play right here while you browse.</p>
+      </div>
+      <form class="music-form" id="musicForm" autocomplete="off">
+        <label class="sr-only" for="musicUrl">Music link</label>
+        <input id="musicUrl" type="text" inputmode="url" placeholder="Spotify, YouTube, Apple Music or SoundCloud link">
+        <button class="btn btn-primary sm" type="submit">Load</button>
+      </form>
+      <p class="music-hint" id="musicHint" aria-live="polite">Tip: log in to Spotify in this browser to hear full songs instead of previews.</p>
+      <button class="link-btn" type="button" id="musicClear">Remove current music</button>
+    </section>
+    <button class="music-toggle" type="button" id="musicToggle" aria-expanded="false" aria-controls="musicPanel">
+      <svg class="ico" aria-hidden="true"><use href="#i-music"/></svg><span>Our song</span>
+    </button>
+  </div>
+
+  <!-- ============ DIALOGS ============ -->
+  <dialog class="modal" id="photoDialog" aria-labelledby="photoDialogTitle">
+    <form class="modal-body" id="photoForm">
+      <div class="modal-head">
+        <h2 id="photoDialogTitle">Add to our story</h2>
+        <button class="icon-btn sm" type="button" id="photoClose" aria-label="Close"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <label class="drop" id="photoDrop" for="photoFiles">
+        <svg class="ico lg" aria-hidden="true"><use href="#i-upload"/></svg>
+        <strong>Choose photos</strong>
+        <span>or drag them here</span>
+      </label>
+      <input class="sr-only" id="photoFiles" type="file" accept="image/*" multiple>
+      <div class="preview-grid" id="photoPreview"></div>
+      <div class="field">
+        <label for="photoCaption">Caption (optional)</label>
+        <input id="photoCaption" type="text" maxlength="160" placeholder="The night we got lost and found the best tacos">
+      </div>
+      <div class="field">
+        <label for="photoDate">When was this?</label>
+        <input id="photoDate" type="date">
+      </div>
+      <p class="form-note" id="photoStatus" aria-live="polite"></p>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="photoCancel">Cancel</button>
+        <button class="btn btn-primary" type="submit" id="photoSubmit" disabled>Add to our story</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="editDialog" aria-labelledby="editDialogTitle">
+    <form class="modal-body" id="editForm">
+      <div class="modal-head">
+        <h2 id="editDialogTitle">Edit this moment</h2>
+        <button class="icon-btn sm" type="button" id="editClose" aria-label="Close"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="field">
+        <label for="editCaption">Caption</label>
+        <input id="editCaption" type="text" maxlength="160">
+      </div>
+      <div class="field">
+        <label for="editDate">Date</label>
+        <input id="editDate" type="date">
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="editCancel">Cancel</button>
+        <button class="btn btn-primary" type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="settingsDialog" aria-labelledby="settingsDialogTitle">
+    <form class="modal-body" id="settingsForm">
+      <div class="modal-head">
+        <h2 id="settingsDialogTitle">Settings and backup</h2>
+        <button class="icon-btn sm" type="button" id="settingsClose" aria-label="Close"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="field">
+        <label for="setName1">First name</label>
+        <input id="setName1" type="text" maxlength="40">
+      </div>
+      <div class="field">
+        <label for="setName2">Second name</label>
+        <input id="setName2" type="text" maxlength="40">
+      </div>
+      <div class="field">
+        <label for="setStart">The day we became a couple</label>
+        <input id="setStart" type="date">
+      </div>
+      <div class="field">
+        <label for="setTagline">Our line</label>
+        <input id="setTagline" type="text" maxlength="140">
+      </div>
+      <p class="form-note">These are saved in this browser. To make them the same on every device, set them in <code>js/config.js</code>.</p>
+
+      <div class="backup">
+        <h3>Backup</h3>
+        <p class="form-note">Photos, movies, places and ideas live in this browser. Download a backup to keep a copy, or to move everything to another phone or computer.</p>
+        <div class="backup-actions">
+          <button class="btn btn-ghost" type="button" id="exportBtn"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>Download backup</button>
+          <button class="btn btn-ghost" type="button" id="importBtn"><svg class="ico" aria-hidden="true"><use href="#i-upload"/></svg>Restore backup</button>
+          <input class="sr-only" id="importFile" type="file" accept="application/json,.json" tabindex="-1">
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="settingsCancel">Cancel</button>
+        <button class="btn btn-primary" type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/slideshow.js"></script>
+  <script src="js/lists.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
