@@ -13,11 +13,15 @@
     var c = E.config || {};
     var s = Store.get('settings', {}) || {};
     var names = c.names || [];
+
+    var name1 = String(names[0] || '').trim();
+    var name2 = String(names[1] || '').trim();
+    
     return {
-      name1: (s.name1 || names[0] || 'Your Name').trim(),
-      name2: (s.name2 || names[1] || 'Her Name').trim(),
-      startDate: s.startDate !== undefined ? s.startDate : (c.startDate || ''),
-      tagline: s.tagline !== undefined ? s.tagline : (c.tagline || '')
+      name1: name1 || String(s.name1 || 'Your Name').trim(),
+      name2: name2 || String(s.name2 || 'Her Name').trim(),
+      startDate: c.startDate || s.startDate || '',
+      tagline: c.tagline || s.tagline || ''
     };
   }
 
