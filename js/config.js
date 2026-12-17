@@ -8,11 +8,11 @@ window.Eternity = window.Eternity || {};
 
 window.Eternity.config = {
   // The two names shown in the title.
-  names: ['Your Name', 'Her Name'],
+  names: ['Tyrik', 'Mariah'],
 
   // The day you became a couple, as YYYY-MM-DD (leave '' to hide the counter).
   // Example: '2025-02-14'
-  startDate: '',
+  startDate: '2025-10-16',
 
   // The line under your names.
   tagline: 'Out of every place we could spend forever, I choose wherever you are.',
@@ -20,7 +20,7 @@ window.Eternity.config = {
   // Optional default music for both of you. Paste a Spotify, YouTube,
   // Apple Music or SoundCloud link. Leave '' to choose it on the site.
   // Example: 'https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M'
-  playlistUrl: '',
+  playlistUrl: 'https://open.spotify.com/playlist/2Xve0LsJboUZGFy8jWrLHz?si=200d60aaf1c74189',
 
   // Photos that live in the repository (the "photos" folder). These show up
   // for both of you on every device. Photos added on the website itself are
